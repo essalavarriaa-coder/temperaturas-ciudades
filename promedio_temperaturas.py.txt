@@ -1,0 +1,23 @@
+# promedio_temperaturas.py
+
+# Datos simulados: Temperaturas [Ciudad][Semana][Día]
+temperaturas = [
+    # Ciudad 1
+    [
+        [25, 26, 27, 28, 29, 30, 31],  # Semana 1
+        [26, 27, 28, 29, 30, 31, 32],  # Semana 2
+    ],
+    # Ciudad 2
+    [
+        [20, 21, 22, 23, 24, 25, 26],  # Semana 1
+        [21, 22, 23, 24, 25, 26, 27],  # Semana 2
+    ]
+]
+
+nombres_ciudades = ["Ciudad 1", "Ciudad 2"]
+
+for idx_ciudad, ciudad in enumerate(temperaturas):
+    print(f"\nTemperaturas de {nombres_ciudades[idx_ciudad]}:")
+    for idx_semana, semana in enumerate(ciudad):
+        promedio = sum(semana) / len(semana)
+        print(f"  Semana {idx_semana + 1}: Promedio = {promedio:.2f}°C")
